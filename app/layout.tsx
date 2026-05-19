@@ -1,30 +1,35 @@
-import { Geist, Geist_Mono, Inter } from "next/font/google"
+import type { Metadata } from "next";
+import { Outfit } from "next/font/google";
+import "./globals.css";
+import Navbar from "../components/Navbar";
+import Footer from "../components/Footer";
+import MusicPlayer from "../components/MusicPlayer";
 
-import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
-
-const inter = Inter({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const outfit = Outfit({
   subsets: ["latin"],
-  variable: "--font-mono",
-})
+  variable: "--font-sans",
+});
+
+export const metadata: Metadata = {
+  title: "Vaidhegi's Birthday Surprise ✨",
+  description: "An emotional interactive birthday film.",
+};
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode
+  children: React.ReactNode;
 }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", inter.variable)}
-    >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
+    <html lang="en" className="dark">
+      <body
+        className={`${outfit.variable} antialiased bg-[#050205]`}
+      >
+        <Navbar />
+        <MusicPlayer />
+        {children}
+        <Footer />
       </body>
     </html>
-  )
+  );
 }
