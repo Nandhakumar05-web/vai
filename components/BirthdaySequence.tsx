@@ -153,7 +153,7 @@ export default function BirthdaySequence() {
               className="absolute inset-0 flex items-center justify-center pointer-events-none z-20 mix-blend-overlay"
             >
               <h1 className="text-[12vw] font-black text-white/40 tracking-widest text-center select-none" style={{ textShadow: "0 0 40px rgba(255,255,255,0.8)" }}>
-                VAIDHEGI
+                HINATA
               </h1>
             </motion.div>
           )}

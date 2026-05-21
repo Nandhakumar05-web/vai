@@ -82,7 +82,7 @@ export default function SequenceText({ progress }: SequenceTextProps) {
       >
         <div className="glass-card p-8 md:p-20 max-w-[90vw] md:max-w-3xl mx-auto bg-white/5 backdrop-blur-3xl border border-yellow-500/20 shadow-[0_0_80px_rgba(255,215,0,0.15)] rounded-[2rem] md:rounded-[3rem]">
           <h1 className="text-4xl md:text-8xl font-light text-white mb-4 md:mb-6 text-glow tracking-tight" style={{ textShadow: '0 0 40px rgba(255, 182, 193, 0.6)' }}>
-            Happy Birthday <br className="hidden md:block"/> Vaidhegi 🎂✨
+            Happy Birthday <br className="hidden md:block"/> Hinata 🎂✨
           </h1>
         </div>
       </motion.div>

@@ -15,7 +15,7 @@ export default function Footer() {
         </p>
         <div className="w-full flex justify-between items-center border-t border-white/5 pt-6 text-xs text-white/30">
           <p>© {new Date().getFullYear()} Birthday Surprise</p>
-          <p>For Vaidhegi</p>
+          <p>For Hinata</p>
         </div>
       </div>
     </footer>

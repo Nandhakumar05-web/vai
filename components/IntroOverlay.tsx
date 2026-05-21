@@ -44,7 +44,7 @@ export default function IntroOverlay() {
         transition={{ delay: 1.5, duration: 2, ease: "easeOut" }}
         className="text-5xl md:text-7xl font-light text-pink-100 text-glow tracking-tight mb-12"
       >
-        For Vaidhegi 💖
+        For Hinata 💖
       </motion.h1>
 
       {!hasClicked ? (

@@ -11,7 +11,7 @@ const outfit = Outfit({
 });
 
 export const metadata: Metadata = {
-  title: "Vaidhegi's Birthday Surprise ✨",
+  title: "Hinata's Birthday Surprise ✨",
   description: "An emotional interactive birthday film.",
 };
 

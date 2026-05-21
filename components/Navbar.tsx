@@ -26,7 +26,7 @@ export default function Navbar() {
           ✨ Birthday Surprise
         </div>
         <div className="px-4 py-1.5 rounded-full border border-pink-500/30 bg-pink-500/10 text-pink-200 text-sm font-medium backdrop-blur-md shadow-[0_0_15px_rgba(236,72,153,0.15)]">
-          For Vaidhegi💖
+          For Hinata💖
         </div>
       </div>
     </motion.header>
